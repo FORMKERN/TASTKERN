@@ -2,8 +2,8 @@
 
 FORMcore macht aus deinem VoCore-Display einen Begleiter für Schreibtisch und Simracing-Rig.
 Uhr, Wetter, Kalender, Musik, PC-Werte, Radio und ein Browser laufen kostenlos.
-Mit **FORMcore Plus** kommen Streckenkarte, Schaltblitz, Bambu-Lab-Drucker, Philips Hue und mehrere Displays dazu.
-**FORMcore Productivity** bringt Stream-Deck-Tasten für Fusion, OrcaSlicer, Word, Excel und DaVinci Resolve.
+Mit **FORMcore Plus** kommen Streckenkarte und Schaltblitz fürs Simracing (nur Windows), Bambu-Lab-Drucker, Philips Hue und mehrere Displays dazu.
+**FORMcore Productivity** bringt Stream-Deck-Tasten für Fusion, OrcaSlicer, Word, Excel und DaVinci Resolve. Dafür brauchst du kein Display, nur ein Elgato Stream Deck.
 **FORMcore Max** enthält beides.
 
 **[FORMcore herunterladen](../../releases/latest)** · [Lizenzen kaufen](https://formkern.com/formcore) · [Datenschutz](https://formkern.com/datenschutz-formcore) · [Kontakt](mailto:kontakt@formkern.com)
@@ -24,9 +24,9 @@ Dann das Display anschließen. FORMcore erkennt es von selbst. Ein Elgato Stream
 
 ## Updates
 
-FORMcore sucht auf Wunsch selbst nach neuen Versionen und installiert sie nach deiner Bestätigung.
-Jedes Setup ist von FORMKERN digital signiert (Datei `.sig` neben dem Setup). FORMcore installiert ein Update
-nur, wenn die Signatur stimmt. Die Datei `.sha256` enthält die Prüfsumme zum Vergleichen.
+FORMcore sucht auf Wunsch selbst nach neuen Versionen und meldet sich, wenn eine neue da ist.
+Unter Windows installiert FORMcore das Update nach deiner Bestätigung selbst. Jedes Windows-Setup ist von FORMKERN digital signiert (Datei `.sig` neben dem Setup), und FORMcore installiert es nur, wenn die Signatur stimmt.
+Am Mac zeigt FORMcore die neue Version an und verlinkt die DMG. Die Dateien `.sha256` enthalten die Prüfsumme zum Vergleichen.
 
 ## Dieses Repository
 
@@ -39,9 +39,9 @@ Fehler gefunden oder eine Idee? Schreib an kontakt@formkern.com oder öffne ein 
 ---
 
 **English:** FORMcore turns a VoCore display into a companion for your desk and sim rig. Download the setup for
-Windows 10/11 or the DMG for Mac from [Releases](../../releases/latest). Requires a VoCore MPRO display.
-FORMcore Plus adds track maps, shift lights, printer and Hue control, FORMcore Productivity adds Stream Deck keys
-for Fusion, OrcaSlicer, Office and DaVinci Resolve, FORMcore Max includes
-both: [formkern.com/formcore](https://formkern.com/formcore).
+Windows 10/11 or the DMG for Mac from [Releases](../../releases/latest).
+FORMcore Plus requires a VoCore MPRO display and adds track maps and shift lights (Windows only), printer and Hue control.
+FORMcore Productivity only needs an Elgato Stream Deck and adds keys for Fusion, OrcaSlicer, Office and DaVinci Resolve.
+FORMcore Max includes both: [formkern.com/formcore](https://formkern.com/formcore).
 
 © FORMKERN, Hendrik Schwalm. Alle Rechte vorbehalten, soweit nicht anders angegeben.
