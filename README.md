@@ -6,7 +6,7 @@ Mit **TASTKERN Plus** kommen Streckenkarte und Schaltblitz fürs Simracing (nur 
 **TASTKERN Productivity** bringt Stream-Deck-Tasten für Fusion, OrcaSlicer, Word, Excel und DaVinci Resolve. Dafür brauchst du kein Display, nur ein Elgato Stream Deck.
 **TASTKERN Max** enthält beides.
 
-**[TASTKERN herunterladen](../../releases/latest)** · [Lizenzen kaufen](https://formkern.com/TASTKERN) · [Datenschutz](https://formkern.com/datenschutz-TASTKERN) · [Kontakt](mailto:kontakt@formkern.com)
+**[TASTKERN herunterladen](../../releases/latest)** · [Lizenzen kaufen](https://formkern.com/tastkern) · [Datenschutz](https://formkern.com/datenschutz-tastkern) · [Kontakt](mailto:kontakt@formkern.com)
 
 ## Installieren
 
@@ -42,6 +42,6 @@ Fehler gefunden oder eine Idee? Schreib an kontakt@formkern.com oder öffne ein 
 Windows 10/11 or the DMG for Mac from [Releases](../../releases/latest).
 TASTKERN Plus requires a VoCore MPRO display and adds track maps and shift lights (Windows only), printer and Hue control.
 TASTKERN Productivity only needs an Elgato Stream Deck and adds keys for Fusion, OrcaSlicer, Office and DaVinci Resolve.
-TASTKERN Max includes both: [formkern.com/TASTKERN](https://formkern.com/TASTKERN).
+TASTKERN Max includes both: [formkern.com/tastkern](https://formkern.com/tastkern).
 
 © FORMKERN, Hendrik Schwalm. Alle Rechte vorbehalten, soweit nicht anders angegeben.
