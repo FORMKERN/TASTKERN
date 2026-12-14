@@ -22,6 +22,10 @@ Dann das Display anschließen. TASTKERN erkennt es von selbst. Ein Elgato Stream
 - Windows zeigt vielleicht „Der Computer wurde durch Windows geschützt“. Klick auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“.
 - Der Mac meldet vielleicht, dass TASTKERN nicht geöffnet werden kann. Öffne dann Systemeinstellungen → Datenschutz & Sicherheit und klick unten bei TASTKERN auf „Dennoch öffnen“.
 
+## Stream-Deck-Profile
+
+Fertige Profile zum Importieren gibt es [hier](https://github.com/FORMKERN/TASTKERN/releases/tag/profile). Datei herunterladen und doppelt anklicken.
+
 ## Updates
 
 TASTKERN sucht auf Wunsch selbst nach neuen Versionen und meldet sich, wenn eine neue da ist.
